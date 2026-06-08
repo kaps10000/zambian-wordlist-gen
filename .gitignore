@@ -1,0 +1,9 @@
+# Generated wordlist outputs (regenerable from the script)
+*.txt
+fake_zambian_wordlist*.txt
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
